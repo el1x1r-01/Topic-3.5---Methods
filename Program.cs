@@ -8,7 +8,7 @@ namespace Topic_3._5___Methods
         {
             Console.WriteLine("     /");
             Console.WriteLine("    /");
-            Console.WriteLine("\\  /");
+            Console.WriteLine("\\  /"); // Since '\' is a special character, we must use two of them to print one
             Console.WriteLine(" \\/");
         }
 
@@ -48,12 +48,13 @@ namespace Topic_3._5___Methods
 
         public static double CircleCircumference(double radius)
         {
-            double radius = 7;
             return 2 * Math.PI * radius;
         }
 
         static void Main(string[] args)
         {
+            //Part1
+            
             Console.WriteLine("Hello, world!");
             DrawCheck();
 
@@ -66,9 +67,13 @@ namespace Topic_3._5___Methods
 
             Console.WriteLine("");
 
+            //Part 2
+
             DrawX();
 
             Console.WriteLine("");
+
+            //Part 3
 
             double itemPrice = 100;
             double tax = CalculateTax(itemPrice);
@@ -76,17 +81,23 @@ namespace Topic_3._5___Methods
 
             Console.WriteLine("");
 
+            //Part4
+
             drawSquare();
+
+            //Part5
 
             Console.WriteLine("");
 
             double final = FinalPrice(itemPrice);
             Console.WriteLine("The final price is: $" + final);
 
-            //Supposed to be FinalPrice(double price)
+            //Part6
+
+            Console.WriteLine("");
 
             double radius = 7;
-            Console.WriteLine("The circumference of a cirle with a radius of " + radius + " is " + CircleCircumference);
+            Console.WriteLine("The circumference of a cirle with a radius of " + radius + " is " + Math.Round(CircleCircumference(radius), 3));
         }
     }
 }
